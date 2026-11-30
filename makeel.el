@@ -3,7 +3,7 @@
 ;; Copyright (C) 2026 Dmitry Akatov
 ;; Author: Dmitry Akatov <dmitry.akatov@protonmail.com>
 ;; URL: https://github.com/rails-to-cosmos/makeel
-;; Package-Version: 0.2.0
+;; Package-Version: 0.2.1
 ;; Package-Requires: ((emacs "29.1") (transient "0.4"))
 ;; Keywords: tools, processes
 
